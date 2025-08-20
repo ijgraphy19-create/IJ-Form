@@ -1,0 +1,122 @@
+<!-- Progress Bar -->
+<section class="progress-container" id="progressContainer" aria-label="Progress">
+  <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+  <div class="progress-steps">
+    <span class="step active" id="step1">Event Type</span>
+    <span class="step" id="step2">Details</span>
+    <span class="step" id="step3">Services</span>
+    <span class="step" id="step4">Review</span>
+  </div>
+</section>
+
+<!-- Welcome / Event Type Section -->
+<main class="main">
+  <section class="section active" id="welcomeSection">
+    <h2>Tell Us About Your Special Event</h2>
+    <p class="welcome-description">
+      Every moment deserves to be captured with care and artistry. Let us help you preserve your most precious memories with our professional photography services.
+    </p>
+
+    <div class="event-types-grid">
+      <!-- Event cards (click to choose). These are just buttons; JS reads data-event -->
+      <button class="event-card" data-event="Wedding">
+        <span class="event-icon" aria-hidden="true">💍</span>
+        <span class="event-title">Wedding</span>
+        <span class="event-sub">Celebrate your special day with timeless photography</span>
+      </button>
+
+      <button class="event-card" data-event="Engagement">
+        <span class="event-icon" aria-hidden="true">💕</span>
+        <span class="event-title">Engagement</span>
+        <span class="event-sub">Capture the beginning of your forever</span>
+      </button>
+
+      <button class="event-card" data-event="Birthday Party">
+        <span class="event-icon" aria-hidden="true">🎂</span>
+        <span class="event-title">Birthday Party</span>
+        <span class="event-sub">Milestone moments deserve beautiful memories</span>
+      </button>
+
+      <button class="event-card" data-event="Naming Ceremony">
+        <span class="event-icon" aria-hidden="true">👶</span>
+        <span class="event-title">Naming Ceremony</span>
+        <span class="event-sub">Welcome your little one with precious photographs</span>
+      </button>
+
+      <button class="event-card" data-event="Baby Shower">
+        <span class="event-icon" aria-hidden="true">🍼</span>
+        <span class="event-title">Baby Shower</span>
+        <span class="event-sub">Celebrating new life and beautiful beginnings</span>
+      </button>
+
+      <button class="event-card" data-event="Corporate Event">
+        <span class="event-icon" aria-hidden="true">💼</span>
+        <span class="event-title">Corporate Event</span>
+        <span class="event-sub">Professional photography for your business occasions</span>
+      </button>
+
+      <button class="event-card" data-event="Concert/Music Event">
+        <span class="event-icon" aria-hidden="true">🎵</span>
+        <span class="event-title">Concert/Music Event</span>
+        <span class="event-sub">Dynamic photography that captures the energy</span>
+      </button>
+
+      <button class="event-card" data-event="House Warming">
+        <span class="event-icon" aria-hidden="true">🏠</span>
+        <span class="event-title">House Warming</span>
+        <span class="event-sub">New beginnings in your beautiful new home</span>
+      </button>
+
+      <button class="event-card" data-event="Anniversary">
+        <span class="event-icon" aria-hidden="true">💐</span>
+        <span class="event-title">Anniversary</span>
+        <span class="event-sub">Celebrating your journey of love together</span>
+      </button>
+
+      <button class="event-card" data-event="Graduation">
+        <span class="event-icon" aria-hidden="true">🎓</span>
+        <span class="event-title">Graduation</span>
+        <span class="event-sub">Achievement moments that last a lifetime</span>
+      </button>
+
+      <button class="event-card" data-event="Family Portrait Session">
+        <span class="event-icon" aria-hidden="true">👨👩👧👦</span>
+        <span class="event-title">Family Portrait Session</span>
+        <span class="event-sub">Timeless portraits of the people you love most</span>
+      </button>
+    </div>
+  </section>
+
+  <!-- Dynamic Form Section (JS will inject event-specific fields here) -->
+  <section class="section" id="formSection">
+    <form id="inquiryForm" novalidate>
+      <div id="dynamicContent"></div>
+
+      <!-- Navigation buttons -->
+      <div class="nav-actions">
+        <button type="button" class="btn secondary" id="prevBtn">Back</button>
+        <button type="button" class="btn primary" id="nextBtn">Next</button>
+        <button type="submit" class="btn accent" id="submitBtn">Submit Inquiry</button>
+      </div>
+    </form>
+  </section>
+
+  <!-- Review Section -->
+  <section class="section" id="reviewSection" aria-live="polite">
+    <h3>Review Your Details</h3>
+    <p>Please review the information below. If everything looks good, submit your inquiry.</p>
+    <div id="reviewContent" class="review-card"></div>
+    <div class="nav-actions">
+      <button type="button" class="btn secondary" id="editBtn">Edit</button>
+      <button type="button" class="btn accent" id="finalSubmitBtn">Submit</button>
+    </div>
+  </section>
+
+  <!-- Thank You Section -->
+  <section class="section" id="thankYouSection">
+    <div class="thankyou-card">
+      <h3>Thank You!</h3>
+      <p>Your inquiry has been received. We’ll review the details and get back within 24 hours with availability and a tailored quote.</p>
+    </div>
+  </section>
+</main>
